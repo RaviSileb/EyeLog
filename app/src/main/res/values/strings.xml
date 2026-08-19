@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">EyeLog</string>
+    <string name="self_mode_summary">Self mode is configured for local capture, protocol review, and secure archive.</string>
+    <string name="start_measurement">Start measurement</string>
+    <string name="measurement_started">Measurement started. The protocol is now running.</string>
+</resources>
